@@ -1,2 +1,1 @@
-# Performance-Data-Analysis
-Data analytics project demonstrating data preparation, analysis, visualization, and interpretation using Tableau and PowerPoint.
+This Excel data analysis project demonstrates my ability to organize, analyze, and interpret data using Microsoft Excel. The project highlights practical skills in spreadsheet management, data analysis, and presenting information clearly to support business decision-making.
